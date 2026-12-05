@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "FairShare",
+    "slug": "fairshare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["web"],
+    "web": { "bundler": "metro", "output": "single", "name": "FairShare", "shortName": "FairShare" }
+  }
+}
